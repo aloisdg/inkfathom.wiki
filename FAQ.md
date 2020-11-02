@@ -16,3 +16,7 @@ If it is still failing but Spelltable's scanner can scan official card, may be y
 # What if Spelltable doesn't recognize my text card?
 
 Spelltable cant scan text card. You can use a software like OBS Studio to cheat on camera.
+
+# Homeprinting is nice, but how can I have cardboard cards?
+
+Check those links: [/r/bootlegmtg's wiki](https://old.reddit.com/r/bootlegmtg/wiki/index), [MPC Autofill](https://mpcautofill.com/), and [MPC Proxy](https://www.mpcproxy.com/).
